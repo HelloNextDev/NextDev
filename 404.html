@@ -11,8 +11,8 @@
         }
         body {
             display: flex;
-            align-items: center;      /* 垂直居中 */
-            justify-content: center;  /* 水平居中 */
+            align-items: center;
+            justify-content: center;
             font-family: system-ui, -apple-system, sans-serif;
             background: #f6f8fa;
             color: #24292f;
@@ -20,9 +20,7 @@
             padding: 20px;
             box-sizing: border-box;
         }
-        .box {
-            max-width: 480px;
-        }
+        .box { max-width: 480px; }
         h1 {
             font-size: 2rem;
             margin: 0 0 12px;
@@ -49,7 +47,7 @@
     <div class="box">
         <h1>没有这个笔记</h1>
         <p>您访问的页面不存在，可能已被移动或删除。</p>
-        <a href="/">返回首页</a>
+        <a href="javascript:history.back()">返回上一页</a>
     </div>
 </body>
 </html>
