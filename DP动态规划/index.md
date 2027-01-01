@@ -4,7 +4,8 @@
 常用模型的整理在下面。
 
 ### 目录
-- [1. 数字三角形模型]()
+- [1. 数字三角形模型](https://hellonextdev.github.io/NextDev/1-数字三角形模型
+- )
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTIzMDEwMzgxNywxODMxMzk1Mjk4XX0=
+eyJoaXN0b3J5IjpbLTk3MzAyNTU4LDE4MzEzOTUyOThdfQ==
 -->
