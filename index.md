@@ -6,17 +6,17 @@
 
 ---
 ### 目录
-
+AcWing算法提高课篇
 ### 其它
 - [常用代码模板速查合集]
 - [CSP-J考点代码模板（初版）](https://hellonextdev.github.io/NextDev/CSP-J算法考点/index)
 
-> 参考资料：[AcWing](https://www.acwing.com) / [Luogu](https://www.luogu.com.cn) 的课程与题目，NOI官网的 [NOI算法大纲](https://www.noi.cn/upload/resources/file/2025/04/18/NOI_Syllabus_Edition_2025.pdf)，部分页面由 [DeepSeek](https://www.deepseek.com) 美化/整理。
-> 作者水平有限，有错误与不足可以给 [作者洛谷](https://www.luogu.com.cn/user/1708408) 发送私信进行反馈。
+> 参考资料：[AcWing](https://www.acwing.com)，部分页面由 [DeepSeek](https://www.deepseek.com) 美化/整理。
+> 作者水平有限，有错误与不足可以给 [作者AcWing](https://www.acwing.com/user/myspace/index/537294) 发送私信进行反馈。
 > MarkDown的学习请访问：[Markdown官方教程](https://markdown.com.cn/)
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTExNDIyNTk4OTIsMTM5NTY0NDM4NywtMT
-Y5MDY1ODI1MCwtMTczOTI2NDQyNCw2Njk0MzE4NDIsMTg1MzEx
-MDQ0OCwtMjEyOTYwMzc0MywtMTkwMjQ4NTY5OCwxMDAxMjk3OD
-I0LC0xMjM1NDcwOTgyXX0=
+eyJoaXN0b3J5IjpbMTMzMDk5OTUxNiwtMTE0MjI1OTg5MiwxMz
+k1NjQ0Mzg3LC0xNjkwNjU4MjUwLC0xNzM5MjY0NDI0LDY2OTQz
+MTg0MiwxODUzMTEwNDQ4LC0yMTI5NjAzNzQzLC0xOTAyNDg1Nj
+k4LDEwMDEyOTc4MjQsLTEyMzU0NzA5ODJdfQ==
 -->
