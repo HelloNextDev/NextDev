@@ -7,7 +7,7 @@
 ---
 ### 目录
 **AcWing算法提高课篇**
-[1.1- DP动态规划 1.1-=数字三角形模型]()
+[第1章 动态规划](https://hellonextdev.github.io/NextDev/DP动态规划)
 
 ### 其它
 - [常用代码模板速查合集]
@@ -17,7 +17,7 @@
 > 作者水平有限，有错误与不足可以给 [作者AcWing](https://www.acwing.com/user/myspace/index/537294) 发送私信进行反馈。
 > MarkDown的学习请访问：[Markdown官方教程](https://markdown.com.cn/)
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMjM0OTAwNjYyLC0xMTQyMjU5ODkyLDEzOT
+eyJoaXN0b3J5IjpbNjM2Njc0MjAzLC0xMTQyMjU5ODkyLDEzOT
 U2NDQzODcsLTE2OTA2NTgyNTAsLTE3MzkyNjQ0MjQsNjY5NDMx
 ODQyLDE4NTMxMTA0NDgsLTIxMjk2MDM3NDMsLTE5MDI0ODU2OT
 gsMTAwMTI5NzgyNCwtMTIzNTQ3MDk4Ml19
