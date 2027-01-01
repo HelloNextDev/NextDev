@@ -4,7 +4,7 @@
 常用模型的整理在下面。
 
 ### 目录
-- [1.数字]()
+- [1. 数字三角形模型]()
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTgzMTM5NTI5OF19
+eyJoaXN0b3J5IjpbLTIzMDEwMzgxNywxODMxMzk1Mjk4XX0=
 -->
